@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Espaddon — аддон RF Online для гильдии ESPADA</title>
-<meta name="description" content="Аддон интерфейса RF Online (сервер Cerberus): окно группы, фильтр радара, панель цели, подсветка, сбор группы из TeamSpeak.">
+<meta name="description" content="Аддон интерфейса RF Online (сервер Cerberus): новый HUD, сумка, хотбар, чат, задания, окна NPC, окно группы, радар, Chip War, больше FPS.">
 <link rel="icon" href="espada-emblem.svg" type="image/svg+xml">
 <style>
   :root {
@@ -132,22 +132,70 @@
     <div data-ru>
       <p>Каждая функция включается отдельно. Выключенная — работает родное окно игры.</p>
 
+      <h3>Интерфейс</h3>
+      <p>Окна игры заменены компактными окнами в одном стиле — на экране больше места под игру. Любое окно
+        двигается по сетке, любую часть можно выключить и вернуть окно игры.</p>
+
+      <h3>Сумка</h3>
+      <ul>
+        <li>Все страницы в одном окне — ничего не нужно листать.</li>
+        <li>В ячейке видно количество, остаток времени, прочность и откат. Новые предметы подсвечены, чужой расы — красные.</li>
+        <li>Сортировка сначала собирает неполные стопки — меньше занятых ячеек.</li>
+        <li>Снаряжение — колонкой рядом с сумкой.</li>
+        <li>Замок: сумка не закрывается по Esc.</li>
+      </ul>
+
+      <h3>Комплекты</h3>
+      <p>Alt+1…5 — переодеться одной клавишей, Alt+` — вернуть основной комплект. Повторное нажатие не снимает вещи.</p>
+
+      <h3>Хотбар и банки</h3>
+      <ul>
+        <li>Shift+ПКМ по бафу — автокаст: удобно качать бафы.</li>
+        <li>Глобальный откат на ячейках, по желанию одна сетка 5×10.</li>
+        <li>Панель банок: на каждой банке — сколько таких во всей сумке. Пустые слоты макроса заполняются сами.</li>
+      </ul>
+
+      <h3>Анимус</h3>
+      <ul>
+        <li>HP и опыт анимуса — полосой над хотбаром.</li>
+        <li>Shift+ПКМ по кнопке атаки — анимус сам атакует каждую новую цель.</li>
+      </ul>
+
+      <h3>Персонаж</h3>
+      <ul>
+        <li>Крупная полоса HP над головой.</li>
+        <li>Бафы, дебафы и допинги — под персонажем, на панели или и там, и там.</li>
+        <li>Убийства, смерти и очки PvP за сегодня.</li>
+      </ul>
+
+      <h3>Чат</h3>
+      <ul>
+        <li>Вкладка «Лут» — вся добыча отдельно, не теряется в событиях.</li>
+        <li>Щелчок по нику — шёпот, ПКМ — меню: в группу, в друзья, почта.</li>
+        <li>Щелчок по [Группа] или [Гильдия] — ответ в этот канал; по ссылке на предмет — его подсказка.</li>
+        <li>Можно читать историю: новые сообщения не сдвигают прокрученный чат.</li>
+        <li>Размер меняется уголком, длинные сообщения переносятся целиком.</li>
+      </ul>
+
+      <h3>Задания</h3>
+      <p>Все задания из журнала одним списком, включая спецзадания, с прогрессом целей. Разложены по группам:
+        Левельные, Путешественник, Картелла, Контракт.</p>
+
+      <h3>Окна NPC</h3>
+      <ul>
+        <li>Торговец и банк открываются рядом с сумкой и не перекрывают её.</li>
+        <li>«Продать мусор» — весь мусор из сумки в окно продажи одной кнопкой; продаёте сами.</li>
+        <li>«Сложить в банк» — всё, что уже лежит в банке, докладывается туда из сумки одной кнопкой.</li>
+        <li>Очистка руды и обмен таликов: нужное из сумки ложится в окно само.</li>
+      </ul>
+
       <h3>Окно группы</h3>
       <ul>
         <li>Клик по имени — участник в цели.</li>
         <li>Сетка 1×8 или 2×4, размер 50–200%.</li>
-        <li>Цвет полосы HP по здоровью или один свой.</li>
         <li>Бафы и дебафы участников. Можно оставить только выбранные бафы — видно, кому чего не хватает.</li>
         <li>Стрелка, куда бежать к участнику, и расстояние. Участник на другой карте — её сокращение (ГШ, Сет, ВК…).</li>
         <li>Правый клик по участнику: передать лидера, исключить, выйти, личный чат, обмен, следовать.</li>
-      </ul>
-
-      <h3>Радар</h3>
-      <ul>
-        <li>Фильтр точек: группа, метки, каждая раса, NPC, монстры, анимусы, башни, шахтёры и т. д.
-          Только скрывает — новых точек не добавляет.</li>
-        <li>Размер 100–300%, прозрачность, дальность 1–5 (колесо мыши над радаром).</li>
-        <li>Кольцо потери аггро: дальше него мобы бросают погоню.</li>
       </ul>
 
       <h3>Панель цели</h3>
@@ -159,14 +207,41 @@
 
       <h3>Привязки Ctrl+1…9</h3>
       <p>Окно с персонажами, которых вы привязали на Ctrl+цифра: ник, стрелка и расстояние, HP и эффекты у себя,
-        цели и группы. Клик — выбрать цель, правый клик — то же меню, что у панели цели, и «Удалить цель».</p>
+        цели и группы. Клик — выбрать цель.</p>
 
-      <h3>Персонажи</h3>
+      <h3>Радар</h3>
       <ul>
-        <li>Подсветка моделей своим цветом: цель, группа, метки, лидер гильдии.</li>
+        <li>Фильтр точек: группа, метки, каждая раса, NPC, монстры, анимусы, башни, шахтёры и т. д.
+          Только скрывает — новых точек не добавляет.</li>
+        <li>Размер 100–300%, прозрачность, дальность 1–5 (колесо мыши над радаром).</li>
+        <li>Кольцо потери аггро: дальше него мобы бросают погоню.</li>
+      </ul>
+
+      <h3>Chip War, данж, пит-боссы</h3>
+      <ul>
+        <li>Окно войны: таймер до начала, ДСУ и убийства, HP кристаллов, у кого чип, отсчёт до Хранителя.</li>
+        <li>Таймер данжа на видном месте.</li>
+        <li>Табличка пит-боссов по локациям: кто появился и кто уже убит.</li>
+        <li>Окно голосования расы закрывается само, если голосовать вам нельзя.</li>
+      </ul>
+
+      <h3>Персонажи в мире</h3>
+      <ul>
+        <li>Подсветка моделей своим цветом: цель, группа, метки, лидер гильдии — видно в толпе.</li>
         <li>Строка гильдии над головой: значок, название и рейтинг отключаются отдельно для своей гильдии,
           своей и чужой расы.</li>
         <li>Скрытие имён суммонов.</li>
+      </ul>
+
+      <h3>Цифры урона</h3>
+      <p>Можно убрать все цифры, оставить только бои с вашим участием или суммировать удар в одну цифру вместо нескольких.</p>
+
+      <h3>Управление</h3>
+      <ul>
+        <li>Все клавиши игры, клиента и мода в одном окне (Ctrl+Shift+H).</li>
+        <li>Можно переназначить и зашитые клавиши клиента: 1…9, Tab, NumLock, Enter.</li>
+        <li>СКМ, Мышь 4, Мышь 5 и колесо работают как обычные клавиши.</li>
+        <li>Режим управления (H) и панель скиллов (\) не переключатся случайно.</li>
       </ul>
 
       <h3>TeamSpeak</h3>
@@ -178,15 +253,11 @@
       <p>ПКМ по кнопке → «Проверка готовности». Запрос в чат группы; ответом считается любое сообщение
         участника. Итог в чат — когда ответили все или через 60 с.</p>
 
-      <h3>Продажа мусора</h3>
-      <p>Кнопка у магазина NPC кладёт мусор из сумки в окно продажи; продаёте сами.</p>
-
       <h3>Производительность</h3>
       <ul>
         <li>Счётчик FPS.</li>
+        <li>Ускорение клиента: больше FPS в массовых драках, без замираний, когда из вида уходят десятки игроков.</li>
         <li>Реже анимировать дальних персонажей: до +12% FPS в толпе.</li>
-        <li>Оптимизация радара: больше FPS в массовых драках.</li>
-        <li>Оптимизация удаления персонажей: игра не замирает, когда из вида уходят десятки игроков.</li>
         <li>Версия DXVK: отрисовка через Vulkan, +20–30% FPS в толпе.</li>
       </ul>
 
@@ -194,6 +265,8 @@
       <ul>
         <li>Без тряски камеры в бою.</li>
         <li>Снятие бафов, залипших после быстрого воскрешения.</li>
+        <li>Игра не зависает, когда персонаж бежит к далёкой точке.</li>
+        <li>Руна защиты на союзника не обездвиживает вас.</li>
       </ul>
 
       <h3>Раскладка</h3>
@@ -204,22 +277,70 @@
     <div data-en>
       <p>Each feature can be turned off separately — the game's own window takes its place.</p>
 
+      <h3>Interface</h3>
+      <p>The game's windows are replaced with compact windows in one style — more of the screen for the game. Any
+        window moves on the grid, any part can be turned off to get the game's window back.</p>
+
+      <h3>Bag</h3>
+      <ul>
+        <li>All pages in one window — no paging.</li>
+        <li>Each cell shows count, time left, durability and cooldown. New items are highlighted, other race's items are red.</li>
+        <li>Sorting first merges partial stacks — fewer cells taken.</li>
+        <li>Equipment as a column next to the bag.</li>
+        <li>Lock: the bag doesn't close on Esc.</li>
+      </ul>
+
+      <h3>Sets</h3>
+      <p>Alt+1…5 — change gear with one key, Alt+` — back to the main set. Pressing again doesn't take items off.</p>
+
+      <h3>Hotbar and potions</h3>
+      <ul>
+        <li>Shift+RMB on a buff — auto-cast: handy for leveling buffs.</li>
+        <li>Global cooldown on cells, an optional single 5×10 grid.</li>
+        <li>Potion bar: each potion shows how many are in the whole bag. Empty macro slots refill by themselves.</li>
+      </ul>
+
+      <h3>Animus</h3>
+      <ul>
+        <li>Animus HP and exp as a bar above the hotbar.</li>
+        <li>Shift+RMB on the attack button — the animus attacks every new target by itself.</li>
+      </ul>
+
+      <h3>Character</h3>
+      <ul>
+        <li>A big HP bar over the head.</li>
+        <li>Buffs, debuffs and dopings — under the character, on the panel, or both.</li>
+        <li>Kills, deaths and today's PvP points.</li>
+      </ul>
+
+      <h3>Chat</h3>
+      <ul>
+        <li>"Loot" tab — all loot in one place, not lost among events.</li>
+        <li>Click a name — whisper, RMB — menu: invite to party, add friend, mail.</li>
+        <li>Click [Party] or [Guild] — reply in that channel; click an item link — its tooltip.</li>
+        <li>Read the history in peace: new messages don't move a scrolled chat.</li>
+        <li>Resize with the corner, long messages wrap whole.</li>
+      </ul>
+
+      <h3>Quests</h3>
+      <p>All quests from the journal in one list, special quests included, with goal progress. Grouped: Level,
+        Traveler, Cartella, Contract.</p>
+
+      <h3>NPC windows</h3>
+      <ul>
+        <li>The trader and the bank open next to the bag and don't cover it.</li>
+        <li>"Sell junk" — all junk from the bag into the sell window with one button; you sell yourself.</li>
+        <li>"Stack into bank" — everything already in the bank is topped up from the bag with one button.</li>
+        <li>Ore refining and talic exchange: what's needed goes from the bag into the window by itself.</li>
+      </ul>
+
       <h3>Party window</h3>
       <ul>
         <li>Click a name to target the member.</li>
         <li>1×8 or 2×4 grid, size 50–200%.</li>
-        <li>HP bar colored by health or a single color.</li>
         <li>Members' buffs and debuffs. Show only selected buffs to see who is missing what.</li>
         <li>An arrow pointing to each member and the distance. A member on another map shows its short name (ГШ, Сет, ВК…).</li>
         <li>Right-click a member: pass leader, kick, leave, whisper, trade, follow.</li>
-      </ul>
-
-      <h3>Radar</h3>
-      <ul>
-        <li>Dot filter: party, marks, each race, NPC, monsters, animus, towers, miners, etc. Hides only —
-          adds no new dots.</li>
-        <li>Size 100–300%, transparency, range 1–5 (mouse wheel over the radar).</li>
-        <li>Aggro-loss ring: beyond it mobs stop chasing.</li>
       </ul>
 
       <h3>Target frame</h3>
@@ -231,15 +352,41 @@
 
       <h3>Binds Ctrl+1…9</h3>
       <p>A window with the characters you bound with Ctrl+digit: name, arrow and distance, HP and effects for yourself,
-        the target and the party. Click selects the target, right-click opens the target panel menu plus "Remove
-        target".</p>
+        the target and the party. Click selects the target.</p>
 
-      <h3>Characters</h3>
+      <h3>Radar</h3>
       <ul>
-        <li>Model highlighting in your colors: target, party, marks, guild leader.</li>
+        <li>Dot filter: party, marks, each race, NPC, monsters, animus, towers, miners, etc. Hides only —
+          adds no new dots.</li>
+        <li>Size 100–300%, transparency, range 1–5 (mouse wheel over the radar).</li>
+        <li>Aggro-loss ring: beyond it mobs stop chasing.</li>
+      </ul>
+
+      <h3>Chip War, dungeon, pit bosses</h3>
+      <ul>
+        <li>War window: timer to the start, DSU and kills, crystal HP, who has the chip, countdown to the Keeper.</li>
+        <li>The dungeon timer in plain sight.</li>
+        <li>Pit boss table by location: who appeared and who is already dead.</li>
+        <li>The race vote window closes by itself if you can't vote.</li>
+      </ul>
+
+      <h3>Characters in the world</h3>
+      <ul>
+        <li>Model highlighting in your colors: target, party, marks, guild leader — easy to spot in a crowd.</li>
         <li>Guild line above heads: emblem, name and rank toggle separately for own guild, own race and
           other race.</li>
         <li>Hide summon names.</li>
+      </ul>
+
+      <h3>Damage numbers</h3>
+      <p>Hide all numbers, keep only fights you're in, or sum a hit into one number instead of several.</p>
+
+      <h3>Controls</h3>
+      <ul>
+        <li>Every key of the game, the client and the mod in one window (Ctrl+Shift+H).</li>
+        <li>The client's hard-wired keys can be rebound too: 1…9, Tab, NumLock, Enter.</li>
+        <li>Middle button, Mouse 4, Mouse 5 and the wheel work as ordinary keys.</li>
+        <li>The movement mode (H) and the skill bar (\) can't be switched by accident.</li>
       </ul>
 
       <h3>TeamSpeak</h3>
@@ -251,15 +398,11 @@
       <p>Right click the button → "Ready check". A request goes to party chat; any message from a member counts
         as an answer. Result goes to chat when all answered or after 60 s.</p>
 
-      <h3>Sell junk</h3>
-      <p>A button at the NPC shop puts junk from the bag into the sell window; you sell yourself.</p>
-
       <h3>Performance</h3>
       <ul>
         <li>FPS counter.</li>
+        <li>Client speed-up: more FPS in mass fights, no freezes when dozens of players leave view.</li>
         <li>Animate distant characters less often: up to +12% FPS in crowds.</li>
-        <li>Radar optimization: more FPS in mass fights.</li>
-        <li>Character removal optimization: the game no longer freezes when dozens of players leave view.</li>
         <li>DXVK version: rendering through Vulkan, +20–30% FPS in crowds.</li>
       </ul>
 
@@ -267,6 +410,8 @@
       <ul>
         <li>No camera shake in combat.</li>
         <li>Removes buffs stuck after a quick revive.</li>
+        <li>The game doesn't hang when the character runs to a far point.</li>
+        <li>A protection rune on an ally doesn't root you.</li>
       </ul>
 
       <h3>Layout</h3>
